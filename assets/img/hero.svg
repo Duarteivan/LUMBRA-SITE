@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" fill="none"><defs><linearGradient id="o" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF9A4D"/><stop offset="1" stop-color="#FF6A13"/></linearGradient></defs><radialGradient id="g" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FF6A13" stop-opacity=".32"/><stop offset="1" stop-color="#FF6A13" stop-opacity="0"/></radialGradient>
+<circle cx="320" cy="260" r="250" fill="url(#g)"/>
+<rect x="40" y="70" width="500" height="340" rx="18" fill="#15120F" stroke="#2A241E"/><path d="M40 112h500" stroke="#2A241E"/><circle cx="64" cy="91" r="4.5" fill="#FF6A13"/><circle cx="80" cy="91" r="4.5" fill="#3A322A"/><circle cx="96" cy="91" r="4.5" fill="#3A322A"/>
+<rect x="60" y="132" width="100" height="258" rx="10" fill="#1E1915"/><rect x="72" y="148" width="58" height="8" rx="4" fill="#FF6A13"/><rect x="72" y="176" width="76" height="8" rx="4" fill="#3A322A"/><rect x="72" y="200" width="64" height="8" rx="4" fill="#3A322A"/><rect x="72" y="224" width="72" height="8" rx="4" fill="#3A322A"/>
+<rect x="180" y="132" width="168" height="72" rx="10" fill="#1E1915"/><rect x="196" y="150" width="70" height="8" rx="4" fill="#FF9A4D"/><rect x="196" y="176" width="110" height="8" rx="4" fill="#3A322A"/>
+<rect x="360" y="132" width="160" height="72" rx="10" fill="#1E1915"/><rect x="376" y="150" width="60" height="8" rx="4" fill="#FF9A4D"/><rect x="376" y="176" width="96" height="8" rx="4" fill="#3A322A"/>
+<rect x="180" y="220" width="340" height="170" rx="10" fill="#1E1915"/>
+<rect x="204" y="320" width="30" height="48" rx="6" fill="#3A322A"/><rect x="250" y="296" width="30" height="72" rx="6" fill="#3A322A"/><rect x="296" y="270" width="30" height="98" rx="6" fill="url(#o)"/><rect x="342" y="300" width="30" height="68" rx="6" fill="#3A322A"/><rect x="388" y="248" width="30" height="120" rx="6" fill="url(#o)"/><rect x="434" y="282" width="30" height="86" rx="6" fill="#3A322A"/>
+<rect x="404" y="320" width="204" height="150" rx="18" fill="#211C17" stroke="#FF6A13" stroke-opacity=".55"/>
+<circle cx="430" cy="346" r="11" fill="#fff"/><rect x="450" y="342" width="70" height="8" rx="4" fill="#A89D91"/>
+<rect x="422" y="368" width="124" height="26" rx="13" fill="#2E2721"/><rect x="476" y="404" width="116" height="26" rx="13" fill="url(#o)"/><rect x="422" y="440" width="84" height="18" rx="9" fill="#2E2721"/>
+</svg>

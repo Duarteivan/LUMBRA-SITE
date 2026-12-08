@@ -1,0 +1,42 @@
+.hero {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 40px;
+  min-height: calc(100vh - 76px);
+  padding-block: 48px;
+}
+
+.hero-copy {
+  display: grid;
+  justify-items: start;
+  gap: 26px;
+}
+
+.hero-copy h1 {
+  max-width: 620px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 6px;
+}
+
+.hero-copy,
+.hero-art {
+  animation: entrar .8s ease both;
+}
+
+.hero-art {
+  animation-delay: .15s;
+  filter: drop-shadow(0 30px 60px rgba(255, 106, 19, .12));
+}
+
+@keyframes entrar {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+}

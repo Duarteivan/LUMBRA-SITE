@@ -1,0 +1,280 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 26px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  border: 1px solid transparent;
+  transition: background .2s, border-color .2s, transform .2s;
+}
+
+.btn-primary {
+  background: var(--laranja);
+  color: var(--preto);
+}
+
+.btn-primary:hover {
+  background: var(--laranja-claro);
+}
+
+.btn-ghost {
+  border-color: #4A4036;
+}
+
+.btn-ghost:hover {
+  border-color: var(--laranja);
+}
+
+.btn-sm {
+  padding: 11px 18px;
+  font-size: 14px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 14px;
+  border: 1px solid var(--linha);
+  border-radius: 99px;
+  font-size: 14px;
+  color: var(--suave);
+  background: var(--carvao);
+}
+
+.tag i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--laranja);
+  box-shadow: 0 0 10px var(--laranja);
+}
+
+.lead {
+  max-width: 520px;
+  font-size: 18px;
+  color: var(--suave);
+}
+
+.section-head {
+  display: grid;
+  gap: 14px;
+  max-width: 640px;
+  margin-bottom: 44px;
+}
+
+.section-head.wide {
+  max-width: 760px;
+}
+
+.section-head p {
+  color: var(--suave);
+  font-size: 17px;
+}
+
+/* Cards */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 24px;
+}
+
+.cards .card {
+  grid-column: span 2;
+}
+
+.cards .card:nth-child(n+4) {
+  grid-column: span 3;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--carvao);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+  overflow: hidden;
+  transition: border-color .2s;
+}
+
+.card:hover {
+  border-color: #5A4634;
+}
+
+.card-img {
+  position: relative;
+  border-bottom: 1px solid var(--linha);
+}
+
+.card-img img {
+  width: 100%;
+}
+
+.card-body {
+  display: grid;
+  gap: 12px;
+  padding: 24px;
+}
+
+.card-body p {
+  color: var(--suave);
+  font-size: 15px;
+}
+
+.card-body ul {
+  display: grid;
+  gap: 6px;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.card-body li {
+  padding-left: 18px;
+  position: relative;
+}
+
+.card-body li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .6em;
+  width: 8px;
+  height: 2px;
+  background: var(--laranja);
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 4px 10px;
+  border-radius: 99px;
+  background: rgba(11, 9, 7, .8);
+  border: 1px solid var(--linha);
+  font-size: 12px;
+  color: var(--suave);
+}
+
+/* Etapas */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  counter-reset: passo;
+}
+
+.steps li {
+  counter-increment: passo;
+  padding-top: 20px;
+  border-top: 2px solid var(--linha);
+}
+
+.steps li::before {
+  content: counter(passo);
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background: var(--laranja);
+  color: var(--preto);
+  font: 700 15px var(--fonte-titulo);
+}
+
+.steps p {
+  margin-top: 8px;
+  color: var(--suave);
+  font-size: 15px;
+}
+
+/* CTA */
+
+.cta-band {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  padding: 56px;
+  border-radius: 24px;
+  border: 1px solid #4A3320;
+  background: radial-gradient(120% 140% at 100% 0%, rgba(255, 106, 19, .28), transparent 60%), var(--carvao);
+}
+
+.cta-band p {
+  max-width: 480px;
+  color: var(--suave);
+  margin-bottom: 8px;
+}
+
+/* Sobre */
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8%;
+  padding-top: 40px;
+  border-top: 1px solid var(--linha);
+}
+
+.statement {
+  font: 500 clamp(24px, 2.8vw, 34px)/1.3 var(--fonte-titulo);
+  letter-spacing: -.02em;
+}
+
+.about h2 {
+  font-size: 24px;
+  margin-bottom: 16px;
+}
+
+.values {
+  margin-top: 32px;
+  display: grid;
+}
+
+.values li {
+  padding: 18px 0;
+  border-top: 1px solid var(--linha);
+}
+
+.values p {
+  margin-top: 4px;
+  color: var(--suave);
+  font-size: 15px;
+}
+
+/* Contato */
+
+.contact {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 8%;
+  align-items: center;
+}
+
+.contact .lead {
+  margin-block: 24px 32px;
+}
+
+.contact-card {
+  display: grid;
+  gap: 10px;
+  justify-items: start;
+  padding: 36px;
+  border: 1px solid var(--linha);
+  border-radius: 20px;
+  background: var(--carvao);
+}
+
+.contact-card img {
+  margin-bottom: 14px;
+}
+
+.contact-card a {
+  margin-top: 6px;
+  font: 600 24px var(--fonte-titulo);
+  color: var(--laranja);
+}
