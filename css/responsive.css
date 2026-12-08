@@ -15,16 +15,6 @@
   .steps {
     grid-template-columns: 1fr 1fr;
   }
-
-  .hero {
-    grid-template-columns: 1fr;
-    min-height: 0;
-    padding-block: 56px;
-  }
-
-  .hero-art {
-    max-width: 560px;
-  }
 }
 
 @media (max-width: 800px) {

@@ -1,6 +1,6 @@
 .hero {
   display: grid;
-  grid-template-columns: 1.05fr .95fr;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
   align-items: center;
   gap: 40px;
   min-height: calc(100vh - 76px);
@@ -30,6 +30,7 @@
 }
 
 .hero-art {
+  width: 100%;
   animation-delay: .15s;
   filter: drop-shadow(0 30px 60px rgba(255, 106, 19, .12));
 }
@@ -38,5 +39,24 @@
   from {
     opacity: 0;
     transform: translateY(16px);
+  }
+}
+
+@media (max-width: 960px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+    padding-block: 56px;
+  }
+
+  .hero-art {
+    max-width: 560px;
+  }
+}
+
+@media (max-width: 600px) {
+  .actions,
+  .actions .btn {
+    width: 100%;
   }
 }
